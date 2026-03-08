@@ -1,0 +1,10 @@
+nick3,100,3
+nick4,100,3
+nick5,100,3
+nick10,100,2
+nick11,100,2
+nick99,100,7
+kkasksak,100,2
+dsadsa,100,3
+klasa,100,7
+dsakodopdf,100,2
